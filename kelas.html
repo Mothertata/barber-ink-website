@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Barber Ink Class</title>
+<meta name="claude:search" content="Halaman kursus barbershop Barber Ink Class: pilih kelas Basic atau Advanced, bandingkan isi kelas, jawab kuis rekomendasi, lihat galeri dokumentasi kelas dan hasil murid, peluang kerja setelah lulus, hitung simulasi balik modal, lalu daftar lewat form yang tersusun jadi pesan WhatsApp. Tampilan gelap dengan aksen emas, cermin barbershop, dan barber pole merah-putih-biru. Mirip landing page akademi atau kursus keterampilan.">
+<meta name="description" content="Kursus barbershop di Barber Ink Pusat, Palangka Raya. Basic untuk pemula (10x pertemuan), Advanced untuk yang sudah bisa (6x pertemuan). Alat dan model disediakan, ujian kelulusan, sertifikat, dan jalur kerja lewat seleksi wawancara.">
+<meta property="og:title" content="Barber Ink Class: kursus barbershop Basic dan Advanced">
+<meta property="og:description" content="Basic untuk pemula, Advanced untuk yang sudah bisa. Alat dan model disediakan. Lulus ujian, dapat sertifikat, dan bisa ikut seleksi wawancara untuk kerja di Barber Ink.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://barberink.barberinkindonesia.workers.dev/kelas">
+<meta property="og:image" content="https://barberink.barberinkindonesia.workers.dev/img/kelas-og.jpg">
+<meta name="theme-color" content="#090404">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap">
+<style>
+/* VOICE occasion: the academy page of the shop's own site, bold and honest, the same after-dark world as the main page
+   IDEA switching sides of the chair: from customer to the barber standing behind it; offers read like the shop's black-and-gold price boards
+   PICTURE the empty chair framed in a Barber Ink mirror beside a turning red-white-blue pole; later a WhatsApp message writing itself
+   COLOUR night #090404, oxblood #3a0b0e fields, gold leaf #f2b52c/#ffd977, pole red #d42a2f and blue #2346a8, cream ink #f8ecd4
+   TYPE Anton uppercase like the logo's sign lettering + Plus Jakarta Sans
+   LAYOUT laptop: title left, mirror and pole right, boards side by side; phone: title, mirror, buttons, then stacked bands */
+:root{color-scheme:dark;--bg:#090404;--ox:#3a0b0e;--gold:#f2b52c;--gold-hi:#ffd977;--ink:#f8ecd4;--mute:#cfb99c;--pr:#d42a2f;--pb:#2346a8;--dark:#240607;--rule:rgba(242,181,44,.25);--bad:#ffb4a8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+a{color:inherit}
+img{max-width:100%}
+h1,h2,h3{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;line-height:1.02;margin:0;text-wrap:balance}
+.in{max-width:1180px;margin:0 auto}
+.band{padding:clamp(64px,8vw,120px) max(5vw,18px)}
+.band h2{font-size:clamp(38px,5vw,68px)}
+.lead{color:var(--mute);font-size:17px;max-width:56ch;margin:16px 0 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;border:0;font:700 16px/1 "Plus Jakarta Sans",system-ui,sans-serif;text-decoration:none;white-space:nowrap;cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.gold{background:linear-gradient(180deg,var(--gold-hi),var(--gold));color:var(--dark);box-shadow:0 10px 30px rgba(242,181,44,.22)}
+.line{border:1.5px solid rgba(248,236,212,.45);color:var(--ink);background:transparent}
+.ico{flex:none;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+:focus-visible{outline:3px solid var(--gold-hi);outline-offset:3px}
+[hidden]{display:none!important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="cm" x1="0" x2="1"><stop offset="0" stop-color="#2f3338"/><stop offset=".3" stop-color="#f4f6f8"/><stop offset=".5" stop-color="#b8bec6"/><stop offset=".78" stop-color="#5a6068"/><stop offset="1" stop-color="#24272b"/></linearGradient>
+<linearGradient id="pg" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".5"/><stop offset=".28" stop-color="#000" stop-opacity="0"/><stop offset=".38" stop-color="#fff" stop-opacity=".6"/><stop offset=".52" stop-color="#fff" stop-opacity="0"/><stop offset=".78" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></linearGradient>
+<radialGradient id="pb"><stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#e9eef6"/><stop offset="1" stop-color="#9aa6b5"/></radialGradient>
+<radialGradient id="pglow"><stop offset="0" stop-color="#dbe6ff" stop-opacity=".34"/><stop offset="1" stop-color="#dbe6ff" stop-opacity="0"/></radialGradient>
+<clipPath id="pc"><rect x="30" y="96" width="60" height="300"/></clipPath>
+<symbol id="i-ok" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+<symbol id="i-shield" viewBox="0 0 28 28"><path d="M14 3l9 3.5v7c0 5.5-3.8 9.3-9 11-5.2-1.7-9-5.5-9-11v-7z"/><path d="M9.5 14.5l3 3 6-6.5"/></symbol>
+<symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M4.2 20l1.2-3.8A8.2 8.2 0 1 1 8.3 19z"/><path d="M9 10.5h6M9 13.5h4"/></symbol>
+<symbol id="i-tool" viewBox="0 0 24 24"><circle cx="6.5" cy="6.5" r="2.8"/><circle cx="6.5" cy="17.5" r="2.8"/><path d="M8.6 8.4L20 17M8.6 15.6L20 7"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></symbol>
+<symbol id="i-dl" viewBox="0 0 24 24"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></symbol>
+</defs></svg>
+
+<style>
+.nav{position:fixed;inset:0 0 auto;z-index:30;display:flex;align-items:center;gap:24px;padding:max(10px,env(safe-area-inset-top)) max(5vw,16px) 10px;transition:background .25s,box-shadow .25s}
+.nav.solid{background:rgba(9,4,4,.94);box-shadow:0 1px 0 var(--rule)}
+.brand img{display:block;height:46px;width:auto}
+.links{display:flex;gap:26px;margin-left:auto}
+.links a{text-decoration:none;font-weight:600;font-size:15px}
+.links a:hover{color:var(--gold-hi)}
+.nav .btn{min-height:44px;padding:0 22px;font-size:15px}
+@media(max-width:860px){.links{display:none}.nav .btn{margin-left:auto}.brand img{height:40px}}
+</style>
+<nav class="nav" id="nav" aria-label="Navigasi">
+<a class="brand" href="index.html" aria-label="Barber Ink, ke halaman utama"><img src="img/logo.webp" width="720" height="437" alt="Barber Ink"></a>
+<div class="links"><a href="#paket">Kelas</a><a href="#galeri">Galeri</a><a href="#peluang">Peluang</a><a href="#modal">Balik modal</a><a href="#bayar">Cara daftar</a><a href="#faq">FAQ</a></div>
+<a class="btn gold" href="#daftar">Daftar</a>
+</nav>
+
+<style>
+.hero{position:relative;overflow:hidden;padding:calc(92px + env(safe-area-inset-top,0px)) max(5vw,18px) clamp(48px,7vw,96px);background:radial-gradient(42% 58% at 76% 46%,rgba(122,20,26,.55),rgba(122,20,26,0) 72%),radial-gradient(22% 30% at 70% 4%,rgba(255,217,119,.16),rgba(255,217,119,0) 70%),var(--bg)}
+.heroGrid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:40px;align-items:center;min-height:min(calc(100svh - 150px),740px)}
+.open{display:inline-flex;align-items:center;gap:10px;margin:0 0 22px;padding:8px 14px;border:1px solid rgba(242,181,44,.45);border-radius:999px;background:rgba(9,4,4,.6);font-size:14px;font-weight:600}
+.open i{flex:none;width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(242,181,44,.25)}
+.hero h1{font-size:clamp(46px,5.8vw,86px)}
+.heroP{color:var(--mute);font-size:18px;max-width:46ch;margin:20px 0 0}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.station{position:relative;display:flex;align-items:flex-end;justify-content:center;gap:clamp(18px,3vw,40px);height:min(70vh,620px)}
+.station::after{content:"";position:absolute;left:8%;right:8%;bottom:-14px;height:28px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.75),rgba(0,0,0,0))}
+.mirror{position:relative;z-index:1;height:100%;aspect-ratio:480/985;padding:10px;border-radius:30px;background:linear-gradient(150deg,#e8b866,#7a4a1a 30%,#f6d48a 52%,#6b3e12 78%,#c9913f);box-shadow:0 34px 60px rgba(0,0,0,.6),0 0 0 1px rgba(0,0,0,.6)}
+.mirror img{display:block;width:100%;height:100%;object-fit:cover;border-radius:21px;background:#1a0d08}
+.mirror::after{content:"";position:absolute;inset:10px;border-radius:21px;background:linear-gradient(115deg,rgba(255,255,255,0) 30%,rgba(255,240,210,.16) 38%,rgba(255,255,255,0) 47%),linear-gradient(rgba(9,4,4,0) 70%,rgba(9,4,4,.5));pointer-events:none}
+.poleS{position:relative;z-index:1;height:76%;aspect-ratio:120/520}
+.poleS svg{display:block;width:100%;height:100%;overflow:visible}
+.stripes{animation:spin 1.8s linear infinite}
+@keyframes spin{to{transform:translateY(-56px)}}
+@media(max-width:860px){
+.heroGrid{display:flex;flex-direction:column;align-items:stretch;gap:0;min-height:0}
+.heroTxt{display:contents}
+.heroTop{order:1}
+.station{order:2;height:clamp(320px,110vw,470px);margin:30px 0 14px}
+.heroCta{order:3}
+.hero h1{font-size:clamp(40px,11.4vw,66px)}
+.heroP{font-size:17px}
+.ctas .btn{flex:1 1 auto;padding:0 18px}
+}
+</style>
+<header class="hero" id="top">
+<div class="in heroGrid">
+<div class="heroTxt">
+<div class="heroTop">
+<p class="open"><i></i>Pendaftaran kelas dibuka</p>
+<h1>Giliranmu berdiri di belakang kursi.</h1>
+<p class="heroP">Kursus barbershop di Barber Ink Pusat, Palangka Raya. Mulai dari nol di kelas Basic, atau naik level di kelas Advanced, dengan alat dan model yang sudah disediakan. Lulus ujian, kamu bisa ikut seleksi wawancara untuk bergabung di Barber Ink.</p>
+</div>
+<div class="heroCta"><div class="ctas"><a class="btn gold" href="#paket">Pilih kelasmu <span aria-hidden="true">→</span></a><a class="btn line" href="#daftar">Daftar via WhatsApp</a></div></div>
+</div>
+<div class="station" aria-hidden="true">
+<div class="mirror"><img src="img/kelas-kursi.webp" width="460" height="965" alt=""></div>
+<div class="poleS" data-pole></div>
+</div>
+</div>
+</header>
+
+<style>
+.pk{background:radial-gradient(60% 60% at 85% 10%,rgba(122,20,26,.35),rgba(122,20,26,0) 70%),#120707}
+.boards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2.4vw,28px);margin-top:36px}
+.board{position:relative;display:flex;flex-direction:column;padding:clamp(20px,2.6vw,30px);border-radius:22px;background:linear-gradient(170deg,#1f0b0c,#0e0606 70%);border:1.5px solid rgba(242,181,44,.55);box-shadow:inset 0 0 0 5px #120707,inset 0 0 0 6px rgba(242,181,44,.22);transition:border-color .2s,transform .2s}
+.board.on{border-color:var(--gold-hi);transform:translateY(-3px)}
+.bHead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.bHead small{font-size:15px;font-weight:600;font-style:italic;color:var(--gold-hi)}
+.tag{display:inline-block;padding:5px 11px;border-radius:999px;background:var(--gold);color:var(--dark);font-weight:700;font-size:13px;line-height:1.3;white-space:nowrap}
+.board h3{font-size:clamp(46px,6vw,76px);margin-top:4px}
+.price{margin:14px 0 0;font:400 clamp(34px,4.4vw,54px)/1 Anton,Impact,sans-serif;color:var(--gold);white-space:nowrap}
+.full{margin:6px 0 0;color:var(--mute);font-size:15px;white-space:nowrap}
+.facts{list-style:none;margin:18px 0 0;padding:6px 0;border-block:1px solid var(--rule)}
+.facts li{display:flex;align-items:center;gap:10px;padding:6px 0;font-weight:700;line-height:1.35}
+.facts .ico{color:var(--gold)}
+.for{margin:14px 0 22px;color:var(--ink)}
+.board .btn{margin-top:auto;width:100%}
+.cmpH{margin:54px 0 0;font-size:clamp(28px,3vw,38px)}
+.cmpWrap{margin-top:18px;border:1px solid var(--rule);border-radius:18px;overflow:clip;background:#0f0606}
+.cmp{width:100%;border-collapse:collapse}
+.cmp th,.cmp td{padding:14px clamp(10px,2vw,22px);border-bottom:1px solid var(--rule);text-align:left;vertical-align:middle}
+.cmp thead th{position:sticky;top:calc(56px + max(10px,env(safe-area-inset-top,0px)));z-index:2;background:#1b0909;font:400 20px/1 Anton,Impact,sans-serif;text-transform:uppercase;color:var(--gold)}
+.cmp thead th:first-child{color:var(--ink);font:700 15px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;text-transform:none}
+.cmp td,.cmp thead th+th{width:clamp(76px,16%,170px);text-align:center}
+.cmp tbody th{font-weight:400}
+.cmp tbody th b{display:block;font-size:16px;line-height:1.35}
+.cmp tbody th span{display:block;color:var(--mute);font-size:14px;line-height:1.45;margin-top:3px}
+.cmp tr.grp th{padding-top:20px;padding-bottom:8px;background:#140808;font:400 17px/1.1 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.02em;color:var(--gold-hi)}
+.cmp tr:last-child>*{border-bottom:0}
+.y,.n{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%}
+.y{background:var(--gold);color:var(--dark)}
+.y .ico{width:18px;height:18px;stroke-width:3}
+.n{color:rgba(207,185,156,.45);font-weight:700}
+.pk[data-sel=basic] [data-c=b],.pk[data-sel=advanced] [data-c=a]{background:rgba(242,181,44,.09)}
+@media(max-width:600px){.boards{grid-template-columns:minmax(0,1fr)}.cmp thead th{top:calc(50px + max(10px,env(safe-area-inset-top,0px)));font-size:17px}.cmp tbody th b{font-size:15px}.cmp tbody th span{font-size:13px}}
+</style>
+<section class="band pk" id="paket">
+<div class="in">
+<h2>Pilih kelasmu</h2>
+<p class="lead">Dua kelas, satu tujuan: kamu bisa memotong dengan percaya diri dan dibayar untuk itu.</p>
+<div class="boards">
+<article class="board" id="bd-basic">
+<div class="bHead"><small>Kelas</small><span class="tag">Pemula</span></div>
+<h3>Basic</h3>
+<p class="price">Rp5 juta</p>
+<p class="full">Rp5.000.000</p>
+<ul class="facts"><li><svg class="ico" aria-hidden="true"><use href="#i-cal"/></svg>10x pertemuan</li><li><svg class="ico" aria-hidden="true"><use href="#i-tool"/></svg>Alat dan model praktik disediakan</li></ul>
+<p class="for">Untuk kamu yang belum pernah atau baru coba-coba memotong. Kami ajari dari nol, karena itu pertemuannya lebih banyak.</p>
+<a class="btn gold" href="#daftar" data-pick="basic">Daftar kelas Basic</a>
+</article>
+<article class="board" id="bd-advanced">
+<div class="bHead"><small>Kelas</small><span class="tag">Profesional</span></div>
+<h3>Advanced</h3>
+<p class="price">Rp4,5 juta</p>
+<p class="full">Rp4.500.000</p>
+<ul class="facts"><li><svg class="ico" aria-hidden="true"><use href="#i-cal"/></svg>6x pertemuan</li><li><svg class="ico" aria-hidden="true"><use href="#i-tool"/></svg>Alat dan model praktik disediakan</li></ul>
+<p class="for">Untuk kamu yang sudah bisa memotong. Lebih singkat karena tidak mulai dari nol.</p>
+<a class="btn gold" href="#daftar" data-pick="advanced">Daftar kelas Advanced</a>
+</article>
+</div>
+<h3 class="cmpH">Isi tiap kelas</h3>
+<div class="cmpWrap">
+<table class="cmp">
+<thead><tr><th scope="col">Yang kamu dapat</th><th scope="col">Basic</th><th scope="col">Advanced</th></tr></thead>
+<tbody id="cmpBody"></tbody>
+</table>
+</div>
+</div>
+</section>
+
+<style>
+.qz{background:linear-gradient(#0f0606,#160808)}
+.qGrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);align-items:start;margin-top:30px}
+.qGrid fieldset{margin:0 0 26px;padding:0;border:0}
+.qGrid legend{padding:0;margin-bottom:12px;font-weight:700;font-size:18px}
+.chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.chip{position:relative;display:block;cursor:pointer}
+.chip input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.chip span{display:flex;align-items:center;min-height:52px;height:100%;padding:10px 14px;border-radius:14px;border:1.5px solid rgba(248,236,212,.3);background:#1a0a0a;font-weight:600;line-height:1.3;transition:background .15s,border-color .15s}
+.chip:hover span{border-color:rgba(242,181,44,.7)}
+.chip input:checked+span{background:var(--gold);border-color:var(--gold);color:var(--dark)}
+.chip input:focus-visible+span{outline:3px solid var(--gold-hi);outline-offset:3px}
+.rec{position:sticky;top:96px;padding:clamp(22px,3vw,32px);border-radius:22px;background:linear-gradient(160deg,#2a0b0d,#150707);border:1.5px solid rgba(242,181,44,.6);box-shadow:inset 0 0 0 5px #170707,inset 0 0 0 6px rgba(242,181,44,.25)}
+.rec small{display:block;font-weight:700;color:var(--gold-hi)}
+.rec h3{font-size:clamp(44px,5vw,68px);margin-top:6px}
+.rec ul{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px}
+.rec li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px}
+.rec li .ico{color:var(--gold);margin-top:2px}
+.rec .btn{margin-top:24px;width:100%}
+.rec .wait{margin:12px 0 0;color:var(--mute)}
+@media(max-width:860px){.qGrid{grid-template-columns:minmax(0,1fr)}.rec{position:static}}
+</style>
+<section class="band qz" id="kuis">
+<div class="in">
+<h2>Bingung pilih yang mana?</h2>
+<p class="lead">Jawab dua pertanyaan, rekomendasinya langsung muncul.</p>
+<div class="qGrid">
+<div>
+<fieldset><legend>Seberapa jauh kamu sudah bisa memotong?</legend><div class="chips" id="qExp"></div></fieldset>
+<fieldset><legend>Setelah lulus, kamu mau apa?</legend><div class="chips" id="qGoal"></div></fieldset>
+</div>
+<div class="rec" id="rec" aria-live="polite">
+<small>Rekomendasi untukmu</small>
+<h3 id="recName">Basic atau Advanced?</h3>
+<p class="wait" id="recWait">Pilih satu jawaban di setiap pertanyaan.</p>
+<ul id="recWhy" hidden></ul>
+<a class="btn gold" id="recGo" href="#daftar" data-pick="" hidden>Daftar kelas ini</a>
+</div>
+</div>
+</div>
+</section>
+
+<style>
+.doc{background:#0d0505;padding-inline:0}
+.doc .in{padding-inline:max(5vw,18px);max-width:calc(1180px + 2*max(5vw,18px))}
+.galHead{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px}
+.arrows{display:flex;gap:10px}
+.arr{width:48px;height:48px;border-radius:50%;border:1.5px solid rgba(242,181,44,.6);background:transparent;color:var(--gold);font:700 20px/1 system-ui,sans-serif;cursor:pointer}
+.arr:hover{background:rgba(242,181,44,.12)}
+.strip{display:flex;align-items:flex-start;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:max(5vw,18px,calc((100% - 1180px)/2));padding:30px max(5vw,18px,calc((100% - 1180px)/2)) 10px;scrollbar-width:thin;scrollbar-color:rgba(242,181,44,.4) transparent}
+.strip figure{flex:none;margin:0;scroll-snap-align:start;max-width:86vw}
+.strip img{display:block;height:clamp(340px,42vw,460px);width:auto;max-width:86vw;object-fit:cover;border-radius:16px;border:1px solid var(--rule);background:#1a0a0a}
+.strip .cert img{height:auto;width:min(86vw,640px);object-fit:contain;background:#fff}
+.strip figcaption{margin-top:10px;font-size:14px;color:var(--mute);max-width:min(86vw,440px)}
+.hasilH{margin-top:48px;font-size:clamp(28px,3vw,38px)}
+.hasil{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:18px 0 0;padding:0;list-style:none}
+.hasil figure{margin:0}
+.hasil img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:14px;border:1px solid var(--rule);background:#1a0a0a}
+.hasil figcaption{margin-top:8px;font-size:14px;line-height:1.4;color:var(--mute)}
+.src{margin:18px 0 0;font-size:14px;color:var(--mute)}
+@media(max-width:760px){.hasil{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band doc" id="galeri">
+<div class="in">
+<div class="galHead"><div><h2>Begini kelasnya</h2><p class="lead">Praktik langsung ke model, didampingi dari dekat, sampai pegang sertifikat. Bukan cuma teori.</p></div><div class="arrows"><button class="arr" type="button" id="prev" aria-label="Foto sebelumnya">←</button><button class="arr" type="button" id="next" aria-label="Foto berikutnya">→</button></div></div>
+</div>
+<div class="strip" id="strip" tabindex="0" aria-label="Dokumentasi Barber Ink Class">
+<figure><img src="img/kelas-d2.webp" width="816" height="880" loading="lazy" alt="Murid berbaju merah merapikan tengkuk model dengan clipper di atas sisir"><figcaption>Pertemuan ke-4: langsung praktik ke model</figcaption></figure>
+<figure><img src="img/kelas-d3.webp" width="715" height="880" loading="lazy" alt="Murid memegang clipper di samping model, sketsa model potongan di dinding"><figcaption>Pertemuan ke-3, sketsa model potongan di samping kursi</figcaption></figure>
+<figure><img src="img/kelas-d1.webp" width="576" height="880" loading="lazy" alt="Rambut model dirapikan di kursi sementara murid lain memperhatikan"><figcaption>Praktik di kursi, diperhatikan dari dekat</figcaption></figure>
+<figure><img src="img/kelas-d7.webp" width="627" height="880" loading="lazy" alt="Rambut model dijepit jari lalu dipotong dengan gunting"><figcaption>Sesi ke-3: latihan teknik gunting</figcaption></figure>
+<figure><img src="img/kelas-d5.webp" width="580" height="880" loading="lazy" alt="Ruang praktik dengan kursi barber dan papan neon Barber Ink"><figcaption>Ruang dan kursi praktik</figcaption></figure>
+<figure><img src="img/kelas-d4.webp" width="662" height="880" loading="lazy" alt="Murid berbaju merah memotong rambut model berjubah garis-garis"><figcaption>Sesi terakhir kelas</figcaption></figure>
+<figure><img src="img/kelas-d8.webp" width="1080" height="790" loading="lazy" alt="Lulusan memegang sertifikat bersama pengajar di depan papan neon Barber Ink"><figcaption>Lulus, sertifikat di tangan</figcaption></figure>
+<figure class="cert"><img src="img/kelas-sertifikat.webp" width="993" height="701" loading="lazy" alt="Sertifikat Barber Ink Academy kelas Basic, nama peserta disamarkan"><figcaption>Sertifikat Barber Ink Academy, kelas Basic 2025. Nama peserta disamarkan.</figcaption></figure>
+</div>
+<div class="in">
+<h3 class="hasilH">Hasil praktik murid</h3>
+<ul class="hasil"><li><figure><img src="img/kelas-h1.webp" width="706" height="880" loading="lazy" alt="Rambut model disisir ke belakang dengan sisi pendek, tampak samping"><figcaption>Hasil murid setelah 4 hari belajar</figcaption></figure></li><li><figure><img src="img/kelas-h2.webp" width="540" height="835" loading="lazy" alt="Potongan model dengan sisi pendek dan atas bervolume, tampak depan"><figcaption>Kelas privat hari ke-4, tampak depan</figcaption></figure></li><li><figure><img src="img/kelas-h3.webp" width="540" height="745" loading="lazy" alt="Potongan yang sama dilihat dari samping"><figcaption>Kelas privat hari ke-4, tampak samping</figcaption></figure></li><li><figure><img src="img/kelas-h4.webp" width="864" height="858" loading="lazy" alt="Potongan dengan gradasi di tengkuk, tampak belakang samping"><figcaption>Hasil praktik kelas Basic</figcaption></figure></li></ul>
+<p class="src">Foto dari story Instagram Barber Ink Class, November 2021.</p>
+</div>
+</section>
+
+<style>
+.wy{background:#0d0505}
+.ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+.way{display:flex;flex-direction:column;gap:10px;padding:24px 22px;border-radius:20px;border:1px solid var(--rule);background:#160808;transition:border-color .15s,transform .15s}
+.way:hover{border-color:rgba(242,181,44,.7);transform:translateY(-2px)}
+.way .ico{width:34px;height:34px;color:var(--gold);stroke-width:1.7}
+.way h3{font-size:26px;line-height:1.08}
+.way p{margin:0;color:var(--mute)}
+.way .tag{align-self:flex-start;margin-top:auto;background:rgba(242,181,44,.14);color:var(--gold-hi);border:1px solid rgba(242,181,44,.5)}
+.way.hi{grid-column:span 2;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:0;padding:0;overflow:hidden;border:1.5px solid rgba(242,181,44,.75);background:linear-gradient(140deg,#2c0b0d,#150707)}
+.way.hi figure{position:relative;margin:0;min-height:280px}
+.way.hi img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 40%}
+.way.hi figcaption{position:absolute;left:12px;bottom:12px;padding:6px 10px;border-radius:999px;background:rgba(9,4,4,.78);font-size:13px;font-weight:600}
+.way.hi .txt{display:flex;flex-direction:column;gap:12px;padding:clamp(22px,3vw,34px)}
+.way.hi h3{font-size:clamp(30px,3.2vw,44px);color:var(--gold)}
+.way.hi p{color:var(--ink);font-size:17px}
+.way.hi .tag{margin-top:0;background:var(--gold);color:var(--dark);border:0}
+@media(max-width:900px){.ways{grid-template-columns:repeat(2,minmax(0,1fr))}.way.hi{grid-column:1/-1}}
+@media(max-width:600px){.ways{grid-template-columns:minmax(0,1fr)}.way.hi{grid-template-columns:minmax(0,1fr)}.way.hi figure{min-height:0;height:250px}}
+</style>
+<section class="band wy" id="peluang">
+<div class="in">
+<h2>Lulus, lalu kursi mana yang kamu ambil?</h2>
+<p class="lead">Satu skill membuka banyak jalan. Mulai dari satu jalur, pindah ke jalur lain kapan saja kamu mau.</p>
+<div class="ways">
+<article class="way hi">
+<figure><img src="img/g5.webp" width="663" height="880" loading="lazy" alt="Kapster Barber Ink sedang menyiapkan pelanggan di ruang potong"><figcaption>Suasana kerja di Barber Ink</figcaption></figure>
+<div class="txt"><span class="tag">Khusus lulusan</span><h3>Gabung Barber Ink, atau disalurkan kerja</h3><p>Lulus ujian kelulusan, kamu bisa ikut seleksi wawancara untuk bergabung dengan tim Barber Ink, atau dibantu disalurkan kerja di barbershop lain.</p></div>
+</article>
+<article class="way"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5V20h16v-9.5"/><path d="M3 10l1.6-5h14.8L21 10c0 1.3-1.1 2.3-2.5 2.3S16 11.3 16 10c0 1.3-1.1 2.3-2.5 2.3h-3C9.1 12.3 8 11.3 8 10c0 1.3-1.1 2.3-2.5 2.3S3 11.3 3 10z"/><path d="M10 20v-4.5h4V20"/></svg><h3>Buka barbershop sendiri</h3><p>Jadi pemilik, bukan cuma pekerja. Kelas Advanced membekalimu ilmu bisnis barbershop.</p><span class="tag">Paling pas: Advanced</span></article>
+<article class="way"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5.5 9.5V20h13V9.5"/><circle cx="10" cy="14" r="1.7"/><circle cx="10" cy="17.6" r="1.7"/><path d="M11.5 14.8l4-2.3M11.5 16.8l4 2.3"/></svg><h3>Barber panggilan</h3><p>Datangi pelanggan di rumah, kos, atau kantor. Modal awalnya alat, bukan sewa tempat, dan bisa dijalankan sambil kuliah atau kerja.</p><span class="tag">Modal kecil</span></article>
+<article class="way"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4L3 6.5V20l6-2.5 6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/></svg><h3>Kerja di kota mana pun</h3><p>Sertifikat dan hasil potonganmu jadi bekal melamar sendiri ke barbershop mana pun, termasuk saat merantau.</p><span class="tag">Bisa dibawa merantau</span></article>
+<article class="way"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2.5"/><path d="M16 10.5l5-3v9l-5-3"/></svg><h3>Kreator konten grooming</h3><p>Setiap potongan bisa jadi konten before-after. Public speaking dan body gesture dari kelas membuatmu percaya diri di depan kamera.</p><span class="tag">Bangun nama sendiri</span></article>
+</div>
+</div>
+</section>
+
+<style>
+.md{background:radial-gradient(55% 60% at 80% 40%,rgba(122,20,26,.4),rgba(122,20,26,0) 72%),#120707}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:start;margin-top:32px}
+.ctrl{display:grid;gap:24px}
+.seg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0;padding:0;border:0}
+.seg legend{padding:0;margin-bottom:10px;font-weight:700}
+.seg .chip span,.opts .chip span{flex-direction:column;align-items:flex-start;justify-content:center;gap:2px}
+.chip small{font-weight:600;font-size:13px;opacity:.85;white-space:nowrap}
+.rng{display:grid;gap:4px}
+.rng label{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-weight:700}
+.rng output{font:400 26px/1 Anton,Impact,sans-serif;color:var(--gold-hi);white-space:nowrap}
+.rng small{color:var(--mute);font-size:14px;line-height:1.45}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;margin:0;background:transparent;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:4px;background:linear-gradient(90deg,var(--gold) var(--f,50%),#3d1a1b var(--f,50%))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;margin-top:-10px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff3c4,var(--gold) 60%,#a86d10);border:2px solid var(--dark);box-shadow:0 3px 10px rgba(0,0,0,.5)}
+input[type=range]::-moz-range-track{height:8px;border-radius:4px;background:#3d1a1b}
+input[type=range]::-moz-range-progress{height:8px;border-radius:4px;background:var(--gold)}
+input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:var(--gold);border:2px solid var(--dark)}
+.note{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;color:var(--mute);font-size:14px}
+.note button{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid rgba(242,181,44,.6);background:transparent;color:var(--gold);font:700 14px/1 "Plus Jakarta Sans",system-ui,sans-serif;cursor:pointer}
+.slim{display:none}
+.res{position:sticky;top:96px;padding:clamp(22px,3vw,32px);border-radius:22px;background:linear-gradient(160deg,#2a0b0d,#130707);border:1.5px solid rgba(242,181,44,.6)}
+.res small{display:block;font-weight:700;color:var(--gold-hi)}
+.big{margin:6px 0 0;font:400 clamp(58px,7.4vw,96px)/.95 Anton,Impact,sans-serif;color:var(--gold);white-space:nowrap}
+.sub{margin:8px 0 0;color:var(--mute)}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:20px 0 0}
+.nums div{padding:12px 14px;border-radius:14px;background:rgba(9,4,4,.55);border:1px solid var(--rule)}
+.nums span{display:block;font-size:14px;color:var(--mute)}
+.nums b{display:block;font:400 26px/1.1 Anton,Impact,sans-serif;color:var(--ink);white-space:nowrap}
+.yr{margin:22px 0 0;font-weight:700}
+.year{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:4px;margin-top:10px}
+.year i{aspect-ratio:1;border-radius:4px;background:var(--gold)}
+.year i.m{background:var(--pr)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin:10px 0 0;font-size:14px;color:var(--mute)}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.legend i{width:12px;height:12px;border-radius:3px;background:var(--gold)}
+.legend i.m{background:var(--pr)}
+.after{margin:16px 0 0;font-weight:600}
+.disc{margin:10px 0 0;font-size:14px;color:var(--mute)}
+@media(max-width:900px){.calc{grid-template-columns:minmax(0,1fr)}.res{position:static;order:-1}.slim{display:block;position:sticky;top:calc(50px + max(10px,env(safe-area-inset-top,0px)));z-index:3;padding:10px 14px;border-radius:0 0 12px 12px;background:#240607;border:1px solid rgba(242,181,44,.5);font-weight:600;box-shadow:0 8px 20px rgba(0,0,0,.4)}.slim b{color:var(--gold-hi)}.slim span{white-space:nowrap}}
+</style>
+<section class="band md" id="modal">
+<div class="in">
+<h2>Hitung sendiri kapan balik modal</h2>
+<p class="lead">Biaya kursus dibayar sekali, skill-nya dipakai seumur hidup. Geser angkanya sesuai rencanamu. Ini simulasi, bukan janji penghasilan.</p>
+<div class="calc">
+<div class="ctrl">
+<p class="slim" id="slim" aria-hidden="true"></p>
+<fieldset class="seg" id="cKelas"><legend>Kelas</legend>
+<label class="chip"><input type="radio" name="c-kelas" value="basic" checked><span>Basic<small>Rp5 juta</small></span></label>
+<label class="chip"><input type="radio" name="c-kelas" value="advanced"><span>Advanced<small>Rp4,5 juta</small></span></label>
+</fieldset>
+<div class="rng"><label for="c-tarif">Tarif per potong <output id="o-tarif" for="c-tarif"></output></label><input type="range" id="c-tarif" min="15000" max="100000" step="5000" value="35000"><small>Atur sesuai tarif di tempatmu bekerja.</small></div>
+<div class="rng"><label for="c-pel">Pelanggan per hari <output id="o-pel" for="c-pel"></output></label><input type="range" id="c-pel" min="1" max="15" step="1" value="4"></div>
+<div class="rng"><label for="c-hari">Hari kerja per minggu <output id="o-hari" for="c-hari"></output></label><input type="range" id="c-hari" min="1" max="7" step="1" value="5"></div>
+<div class="rng"><label for="c-bagi">Bagian bersih untukmu <output id="o-bagi" for="c-bagi"></output></label><input type="range" id="c-bagi" min="30" max="100" step="5" value="60"><small>Kerja di barbershop: sesuai bagi hasil. Usaha sendiri: setelah dikurangi biaya alat dan transport.</small></div>
+<p class="note"><span>Angka awal hanya contoh.</span><button type="button" id="cReset">Pakai contoh lagi</button></p>
+</div>
+<div class="res" aria-live="polite">
+<small>Biaya kursus kembali dalam</small>
+<p class="big" id="rWeeks"></p>
+<p class="sub" id="rCuts"></p>
+<div class="nums"><div><span>Bersih per hari kerja</span><b id="rDay"></b></div><div><span>Bersih per bulan</span><b id="rMonth"></b></div></div>
+<p class="yr">Tahun pertamamu, per minggu</p>
+<div class="year" id="year" aria-hidden="true"></div>
+<p class="legend"><span><i class="m"></i>Menutup biaya kursus</span><span><i></i>Hasil untukmu</span></p>
+<p class="after" id="rAfter"></p>
+<p class="disc">Hasil nyata tergantung skill, lokasi, tarif, dan jam terbangmu.</p>
+</div>
+</div>
+</div>
+</section>
+
+<style>
+.why{background:linear-gradient(#0d0505,#140707)}
+.whyGrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,64px);align-items:center}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:28px}
+@media(min-width:1100px),(min-width:600px) and (max-width:860px){.stats{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.stats div{padding:16px 14px;border-radius:16px;border:1px solid var(--rule);background:#170909}
+.stats b{display:block;font:400 clamp(30px,2.9vw,40px)/1 Anton,Impact,sans-serif;color:var(--gold);white-space:nowrap}
+.stats span{display:block;margin-top:6px;font-size:14px;line-height:1.35;color:var(--mute)}
+.chk{list-style:none;margin:24px 0 0;padding:0}
+.chk li{display:grid;grid-template-columns:28px minmax(0,1fr);column-gap:14px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.chk .ico{grid-row:span 2;width:28px;height:28px;color:var(--gold);stroke-width:2.2}
+.chk b{font-size:17px;line-height:1.35}
+.chk span{color:var(--mute)}
+.faces{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,2vw,20px);list-style:none;margin:0;padding:0}
+.faces img{display:block;width:100%;height:auto;aspect-ratio:1;border-radius:50%;border:2px solid rgba(242,181,44,.6);background:#2a1414}
+.facesCap{margin:16px 0 0;color:var(--mute);text-align:center}
+@media(max-width:860px){.whyGrid{grid-template-columns:minmax(0,1fr)}.faces{max-width:440px;margin-inline:auto}}
+</style>
+<section class="band why" id="kenapa">
+<div class="in whyGrid">
+<div>
+<h2>Belajar dari barbershop yang buka setiap hari</h2>
+<p class="lead">Barber Ink Class dijalankan oleh barbershop yang melayani pelanggan sungguhan setiap hari, bukan dari teori di atas kertas.</p>
+<div class="stats"><div><b>2014</b><span>Tahun berdiri</span></div><div><b>2</b><span>Cabang di Palangka Raya</span></div><div><b>1.600+</b><span>Klien setiap bulan</span></div><div><b>11</b><span>Orang di tim</span></div></div>
+<ul class="chk">
+<li><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg><b>SOP kesehatan sejak 2014</b><span>Neckpaper dan silet sekali pakai, handuk tidak bergantian, alat direndam larutan sterilisasi.</span></li>
+<li><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg><b>Konsultasi sampai tuntas</b><span>Budaya kerja Barber Ink sebelum setiap potongan.</span></li>
+<li><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg><b>Tim lulus uji kompetensi</b><span>Juni 2026, perwakilan tim lulus uji kompetensi Artistic Ladies Cutting &amp; Barber dari Rudy Hadisuwarno School bersama LSP dan BNSP.</span></li>
+</ul>
+</div>
+<div>
+<ul class="faces">
+<li><img src="img/k1.webp" width="360" height="360" loading="lazy" alt="Kapster Barber Ink"></li>
+<li><img src="img/k2.webp" width="360" height="360" loading="lazy" alt="Kapster Barber Ink"></li>
+<li><img src="img/k3.webp" width="360" height="360" loading="lazy" alt="Kapster Barber Ink"></li>
+<li><img src="img/k4.webp" width="360" height="360" loading="lazy" alt="Kapster Barber Ink"></li>
+<li><img src="img/k5.webp" width="360" height="360" loading="lazy" alt="Kapster Barber Ink"></li>
+<li><img src="img/k6.webp" width="360" height="360" loading="lazy" alt="Kapster Barber Ink"></li>
+</ul>
+<p class="facesCap">Kapster Barber Ink hari ini. Lulus ujian, kamu bisa ikut seleksi wawancara untuk bergabung dengan mereka.</p>
+</div>
+</div>
+</section>
+
+<style>
+.pay{background:var(--bg)}
+.steps{position:relative;list-style:none;margin:30px 0 0;padding:0 0 0 70px;counter-reset:s}
+.steps::before{content:"";position:absolute;left:21px;top:6px;bottom:6px;width:16px;border-radius:8px;border:2px solid #8d949c;background:linear-gradient(45deg,var(--pr) 0 12.5%,#fbfbf8 0 25%,var(--pb) 0 37.5%,#fbfbf8 0 50%,var(--pr) 0 62.5%,#fbfbf8 0 75%,var(--pb) 0 87.5%,#fbfbf8 0);background-size:24px 24px;animation:rise 1.4s linear infinite}
+@keyframes rise{to{background-position:0 -24px}}
+.steps li{position:relative;padding:0 0 28px;counter-increment:s}
+.steps li:last-child{padding-bottom:0}
+.steps li::before{content:counter(s);position:absolute;left:-70px;top:-4px;display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:linear-gradient(180deg,var(--gold-hi),var(--gold));color:var(--dark);font:400 26px/1 Anton,Impact,sans-serif;box-shadow:0 0 0 5px var(--bg)}
+.steps b{display:block;font-size:19px;line-height:1.3;padding-top:6px}
+.steps span{display:block;color:var(--mute);margin-top:4px}
+.qris{margin-top:clamp(36px,5vw,56px);padding:clamp(20px,3vw,32px);border-radius:24px;background:linear-gradient(160deg,#2a0b0d,#130707);border:1.5px solid rgba(242,181,44,.6)}
+.qtxt{max-width:60ch}
+.loc{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px 22px;align-items:center;margin-top:clamp(36px,5vw,56px);padding:clamp(18px,2.6vw,26px);border-radius:20px;border:1px solid var(--rule);background:#140808}
+.loc .pin{width:40px;height:40px;color:var(--gold);stroke-width:1.8}
+.loc h3{font-size:24px}
+.loc p{margin:6px 0 0;color:var(--ink)}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.b2{flex:1 1 150px;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 16px;border-radius:12px;border:1.5px solid var(--gold);font:700 15px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;text-decoration:none;white-space:nowrap;cursor:pointer}
+.b2 .ico{width:18px;height:18px}
+.go{background:var(--gold);color:var(--dark)}
+.cp{background:transparent;color:var(--gold)}
+.cp:hover{background:rgba(242,181,44,.12)}
+@media(max-width:860px){.loc{grid-template-columns:auto minmax(0,1fr)}.loc .acts{grid-column:1/-1}}
+.qris h3{font-size:clamp(28px,3vw,38px)}
+.qcard{display:block;width:300px;max-width:100%;margin:18px auto 0;padding:14px;border-radius:18px;background:#fff;box-shadow:0 18px 40px rgba(0,0,0,.5)}
+.qcard img{display:block;width:100%;height:auto}
+.qris p{margin:16px 0 0;color:var(--mute)}
+.qris p b{color:var(--ink)}
+.qris .btn{margin-top:18px;width:100%}
+@media(min-width:861px){
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;padding:0}
+.steps::before{left:29px;right:calc(25% - 50px);top:21px;bottom:auto;width:auto;height:16px;animation-name:slide}
+.steps li{padding:76px 0 0}
+.steps li::before{left:0;top:0}
+.qris{display:grid;grid-template-columns:300px minmax(0,1fr);grid-template-areas:"q h" "q t";column-gap:clamp(28px,4vw,56px);align-items:center}
+.qris h3{grid-area:h;align-self:end}
+.qcard{grid-area:q;margin:0}
+.qtxt{grid-area:t;align-self:start}
+.qtxt .btn{width:auto}
+}
+@keyframes slide{to{background-position:24px 0}}
+@media(max-width:860px){.qcard{width:260px}}
+</style>
+<section class="band pay" id="bayar">
+<div class="in">
+<h2>Cara daftar dan bayar</h2>
+<p class="lead">Empat langkah, semuanya lewat HP.</p>
+<ol class="steps">
+<li><b>Isi form pendaftaran</b><span>Datamu langsung tersusun jadi pesan WhatsApp untuk admin Barber Ink.</span></li>
+<li><b>Admin mengonfirmasi</b><span>Jadwal kelas dan nominal pembayaran dikirim lewat WhatsApp.</span></li>
+<li><b>Bayar lewat QRIS</b><span>Scan QRIS Barber Ink Studio, lalu masukkan nominal sesuai arahan admin.</span></li>
+<li><b>Kirim bukti, mulai kelas</b><span>Kirim bukti bayar ke WhatsApp admin. Sampai jumpa di kelas.</span></li>
+</ol>
+<div class="loc">
+<svg class="ico pin" aria-hidden="true"><use href="#i-pin"/></svg>
+<div class="locTxt"><h3>Lokasi kelas</h3><p id="a-kelas">Barber Ink Pusat, Jl. Sisingamangaraja No. 1, Menteng, Kec. Jekan Raya, Palangka Raya, Kalimantan Tengah 73111</p></div>
+<div class="acts"><a class="b2 go" href="https://www.google.com/maps/dir/?api=1&amp;destination=Barber%20Ink%20Pusat%201%20Palangka%20Raya&amp;destination_place_id=ChIJY_4Y28Kz_C0Rq71yNzW6aTU"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 11l18-8-8 18-2-8z"/></svg>Lihat rute</a><button class="b2 cp" type="button" id="cpAddr"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span>Salin alamat</span></button></div>
+</div>
+<div class="qris">
+<h3>Bayar lewat QRIS</h3>
+<a class="qcard" href="img/qris-barber-ink-studio.png" aria-label="Buka gambar QRIS Barber Ink Studio"><img src="img/qris-barber-ink-studio.png" width="780" height="1135" loading="lazy" alt="QRIS atas nama BARBER INK STUDIO, NMID ID1026480688344"></a>
+<div class="qtxt">
+<p>Sebelum membayar, pastikan nama yang muncul di aplikasimu <b>BARBER INK STUDIO</b> dengan NMID <b>ID1026480688344</b>. Bayar setelah admin mengonfirmasi jadwal dan nominal.</p>
+<p><b>Buka dari HP?</b> Simpan gambar QRIS, lalu di e-wallet atau m-banking pilih Scan dan ambil gambar dari galeri.</p>
+<a class="btn line" href="img/qris-barber-ink-studio.png" download="QRIS-Barber-Ink-Studio.png"><svg class="ico" aria-hidden="true"><use href="#i-dl"/></svg>Simpan gambar QRIS</a>
+</div>
+</div>
+</div>
+</section>
+
+<style>
+.fq{background:linear-gradient(#090404,#120707)}
+.fqGrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px);align-items:start}
+.fq details{border-bottom:1px solid var(--rule)}
+.fq summary{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:60px;padding:14px 0;font-weight:700;font-size:18px;line-height:1.35;cursor:pointer;list-style:none}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary::after{content:"+";flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;border:1.5px solid rgba(242,181,44,.6);color:var(--gold);font-size:22px;font-weight:400;transition:transform .2s}
+.fq details[open] summary::after{transform:rotate(45deg)}
+.fq details p{margin:0 0 18px;color:var(--mute);max-width:62ch}
+.fq .more{margin:22px 0 0;color:var(--mute)}
+.fq .more a{color:var(--gold-hi);font-weight:700;white-space:nowrap}
+@media(max-width:860px){.fqGrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band fq" id="faq">
+<div class="in fqGrid">
+<div><h2>Sebelum kamu daftar</h2><p class="more">Pertanyaan lain? Chat admin di WhatsApp <a href="https://wa.me/6281348109350">0813-4810-9350</a>.</p></div>
+<div>
+<details open><summary>Belum pernah pegang gunting, bisa ikut?</summary><p>Bisa. Kelas Basic memang untuk pemula: dimulai dari pengenalan alat, jenis model haircut, sampai teknik dasar.</p></details>
+<details><summary>Sudah bisa memotong, boleh langsung Advanced?</summary><p>Boleh. Kelas Advanced diawali Seleksi Level Standard untuk memastikan dasarmu siap naik level. Belum yakin? Pakai kuis di atas atau tanya admin.</p></details>
+<details><summary>Perlu bawa alat atau cari model sendiri?</summary><p>Tidak perlu. Alat dan model untuk praktik sudah disediakan.</p></details>
+<details><summary>Kapan jadwalnya, dan di mana kelasnya?</summary><p>Kelas berlangsung di Barber Ink Pusat, Jl. Sisingamangaraja No. 1, Palangka Raya. Jadwalnya dikirim admin lewat WhatsApp setelah kamu mendaftar.</p></details>
+<details><summary>Data pendaftaran saya dipakai untuk apa?</summary><p>Hanya untuk keperluan pendaftaran. Data dari form dikirim ke WhatsApp dan email admin Barber Ink, dan tidak dibagikan ke pihak lain.</p></details>
+</div>
+</div>
+</section>
+
+<style>
+.reg{background:radial-gradient(55% 75% at 78% 40%,rgba(242,181,44,.12),rgba(242,181,44,0) 70%),var(--ox)}
+.regGrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,64px);align-items:start;margin-top:30px}
+.fm{display:grid;gap:18px}
+.fld label,.fld legend{display:block;margin-bottom:7px;padding:0;font-weight:700}
+.fld label em,.fld legend em{font-style:normal;color:var(--gold-hi)}
+.fld input:not([type=checkbox]):not([type=radio]),.fld select,.fld textarea{display:block;width:100%;min-height:52px;padding:12px 14px;border-radius:12px;border:1.5px solid rgba(248,236,212,.35);background:#1e0708;color:var(--ink);font:16px/1.4 "Plus Jakarta Sans",system-ui,sans-serif}
+.fld textarea{min-height:96px;resize:vertical}
+.fld select{appearance:none;-webkit-appearance:none;padding-right:44px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%23f2b52c' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center}
+.fld select option{background:#1e0708;color:var(--ink)}
+.fld input:not([type=checkbox]):not([type=radio]):focus,.fld select:focus,.fld textarea:focus{border-color:var(--gold);outline:none;box-shadow:0 0 0 3px rgba(242,181,44,.3)}
+.fld [aria-invalid=true]{border-color:var(--bad)}
+.fld fieldset{margin:0;padding:0;border:0}
+.err{margin:6px 0 0;color:var(--bad);font-size:14px;font-weight:600}
+.err:empty{display:none}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:14px}
+.opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.opts .chip span{min-height:64px}
+.fld .consent{display:flex;gap:12px;align-items:flex-start;margin:0;font-weight:600;cursor:pointer}
+.consent input{flex:none;appearance:none;-webkit-appearance:none;width:26px;height:26px;margin:0;border-radius:7px;border:2px solid rgba(248,236,212,.6);background:#1e0708 center/18px no-repeat;cursor:pointer}
+.consent input:checked{background-color:var(--gold);border-color:var(--gold);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23240607' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E")}
+.consent input[aria-invalid=true]{border-color:var(--bad)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.pole{display:flex;max-width:470px;height:80px;margin-top:6px;border-radius:24px;text-decoration:none;color:var(--dark);box-shadow:0 14px 26px rgba(0,0,0,.45);transition:transform .15s}
+.pole:hover{transform:translateY(-2px)}
+.cap{flex:none;width:26px;background:linear-gradient(180deg,#fdfdfd,#c3c9d0 46%,#5f656c);box-shadow:inset 0 2px 0 rgba(255,255,255,.7),inset 0 -4px 0 rgba(0,0,0,.25)}
+.cap.l{border-radius:24px 6px 6px 24px}
+.cap.r{border-radius:6px 24px 24px 6px}
+.tube{flex:1;position:relative;display:flex;margin:10px 0;overflow:hidden;border-block:2px solid #8d949c;background:linear-gradient(45deg,var(--pr) 0 12.5%,#fbfbf8 0 25%,var(--pb) 0 37.5%,#fbfbf8 0 50%,var(--pr) 0 62.5%,#fbfbf8 0 75%,var(--pb) 0 87.5%,#fbfbf8 0);background-size:56px 56px;animation:turn 1.6s linear infinite}
+.tube::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(255,255,255,.55),rgba(255,255,255,0) 40%,rgba(0,0,0,0) 60%,rgba(0,0,0,.3));pointer-events:none}
+.lab{position:relative;z-index:1;flex:1;margin-inline:clamp(16px,9%,52px);display:flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(var(--gold-hi),var(--gold) 55%,#d99516);box-shadow:0 0 0 2px var(--dark),inset 0 1px 0 rgba(255,255,255,.6);font:400 clamp(20px,5.6vw,27px)/1 Anton,Impact,sans-serif;text-transform:uppercase;white-space:nowrap}
+.lab span{display:inline-block;transform:skewX(-9deg)}
+@keyframes turn{to{background-position:56px 0}}
+.alt{margin:4px 0 0;color:var(--mute);font-size:15px}
+.alt a{color:var(--gold-hi);font-weight:700;white-space:nowrap}
+.done{padding:16px 18px;border-radius:14px;background:rgba(242,181,44,.12);border:1px solid rgba(242,181,44,.55)}
+.done p{margin:0}
+.done p+p{margin-top:8px;color:var(--mute);font-size:15px}
+.done a{color:var(--gold-hi);font-weight:700}
+.chat{position:sticky;top:96px;padding:20px;border-radius:24px;background:#160405;border:1px solid var(--rule);box-shadow:0 24px 50px rgba(0,0,0,.4)}
+.chat .to{display:flex;align-items:center;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--rule)}
+.chat .to img{width:56px;height:auto}
+.chat .to b{display:block;line-height:1.3}
+.chat .to span{font-size:14px;color:var(--mute)}
+.bubble{margin:16px 0 0 auto;max-width:94%;padding:14px 16px;border-radius:18px 18px 4px 18px;background:#3b0f12;border:1px solid rgba(242,181,44,.35);white-space:pre-wrap;overflow-wrap:anywhere;font-size:15px;line-height:1.5}
+.chat .hint{margin:12px 0 0;font-size:14px;color:var(--mute)}
+@media(max-width:900px){.regGrid{grid-template-columns:minmax(0,1fr)}.chat{display:none}}
+@media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}.opts .chip span{min-height:56px}.two{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr)}}
+</style>
+<section class="band reg" id="daftar">
+<div class="in">
+<h2>Siap pindah ke belakang kursi?</h2>
+<p class="lead">Isi data di bawah. Pesannya langsung tersusun di WhatsApp admin Barber Ink, kamu tinggal tekan Kirim.</p>
+<div class="regGrid">
+<form class="fm" id="form" novalidate>
+<div class="fld"><label for="f-nama">Nama lengkap <em>*</em></label><input id="f-nama" name="nama" autocomplete="name" required><p class="err" id="e-nama"></p></div>
+<div class="fld"><label for="f-wa">Nomor WhatsApp <em>*</em></label><input id="f-wa" name="wa" type="tel" inputmode="tel" autocomplete="tel" placeholder="0812 3456 7890" required><p class="err" id="e-wa"></p></div>
+<div class="two">
+<div class="fld"><label for="f-usia">Usia <em>*</em></label><input id="f-usia" name="usia" type="number" inputmode="numeric" min="10" max="99" required><p class="err" id="e-usia"></p></div>
+<div class="fld"><label for="f-kota">Kota domisili <em>*</em></label><input id="f-kota" name="kota" autocomplete="address-level2" required><p class="err" id="e-kota"></p></div>
+</div>
+<div class="fld"><fieldset><legend>Pilih kelas <em>*</em></legend>
+<div class="opts">
+<label class="chip"><input type="radio" name="kelas" value="basic"><span>Basic<small>Rp5 juta, 10x</small></span></label>
+<label class="chip"><input type="radio" name="kelas" value="advanced"><span>Advanced<small>Rp4,5 juta, 6x</small></span></label>
+<label class="chip"><input type="radio" name="kelas" value="bantu"><span>Bantu pilihkan<small>Admin yang sarankan</small></span></label>
+</div></fieldset><p class="err" id="e-kelas"></p></div>
+<div class="fld"><label for="f-pengalaman">Pengalaman memotong</label><select id="f-pengalaman" name="pengalaman"><option value="">Pilih salah satu</option><option>Belum pernah sama sekali</option><option>Pernah coba, belum rapi</option><option>Sudah bisa model dasar</option><option>Sudah kerja jadi barber</option></select></div>
+<div class="fld"><label for="f-tujuan">Tujuan setelah lulus</label><select id="f-tujuan" name="tujuan"><option value="">Pilih salah satu</option><option>Kerja jadi barber</option><option>Buka barbershop sendiri</option><option>Penghasilan sampingan</option><option>Naik level dan naik tarif</option></select></div>
+<div class="fld"><label for="f-mulai">Rencana mulai</label><select id="f-mulai" name="mulai"><option value="">Pilih salah satu</option><option>Secepatnya</option><option>Bulan depan</option><option>Masih cari info</option></select></div>
+<div class="fld"><label for="f-catatan">Pertanyaan atau catatan</label><textarea id="f-catatan" name="catatan" rows="3"></textarea></div>
+<div class="hp" aria-hidden="true"><label for="f-hp">Kosongkan kolom ini</label><input id="f-hp" name="_honey" tabindex="-1" autocomplete="off"></div>
+<div class="fld"><label class="consent"><input type="checkbox" id="f-ok"><span>Saya setuju data ini dikirim ke WhatsApp dan email admin Barber Ink, hanya untuk keperluan pendaftaran.</span></label><p class="err" id="e-ok"></p></div>
+<a class="pole" id="kirim" href="https://wa.me/6281348109350" target="_blank" rel="noopener" aria-label="Kirim pendaftaran ke WhatsApp admin Barber Ink"><span class="cap l"></span><span class="tube"><span class="lab"><span>Kirim ke WhatsApp</span><span aria-hidden="true">→</span></span></span><span class="cap r"></span></a>
+<div class="done" id="done" role="status" hidden><p><b>WhatsApp sudah dibuka dengan pesan pendaftaranmu.</b> Tekan Kirim di WhatsApp supaya admin menerimanya.</p><p>WhatsApp tidak terbuka? <a id="again" href="https://wa.me/6281348109350" target="_blank" rel="noopener">Buka lagi</a>.<span id="pv"></span></p></div>
+<p class="alt">Lebih suka chat langsung? <a href="https://wa.me/6281348109350">0813-4810-9350</a></p>
+</form>
+<aside class="chat" aria-label="Pratinjau pesan WhatsApp">
+<div class="to"><img src="img/logo.webp" width="720" height="437" alt=""><div><b>Admin Barber Ink</b><span>WhatsApp 0813-4810-9350</span></div></div>
+<p class="bubble" id="bubble"></p>
+<p class="hint">Pesan ini ikut berubah saat kamu mengisi form.</p>
+</aside>
+</div>
+</div>
+</section>
+
+<style>
+.foot{background:#060303;padding:72px max(5vw,18px) max(28px,env(safe-area-inset-bottom));overflow:hidden}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:28px 40px}
+.fgrid h4{margin:0 0 10px;font-size:14px;font-weight:700;color:var(--gold)}
+.fgrid p{margin:0 0 10px;color:var(--mute);font-size:15px}
+.fgrid a.s{display:block;padding:6px 0;text-decoration:none;font-size:15px;overflow-wrap:anywhere}
+.fgrid a.s:hover{color:var(--gold-hi)}
+.fgrid small{color:var(--mute);font-size:14px}
+.word{position:relative;text-align:center;margin-top:56px;line-height:.8}
+.word span{display:inline-block;font:400 clamp(38px,11vw,170px)/.85 Anton,Impact,sans-serif;background:linear-gradient(var(--gold-hi),var(--gold) 45%,#b3191f);-webkit-background-clip:text;background-clip:text;color:transparent;transform:skewX(-8deg);white-space:nowrap}
+.copy{margin:24px 0 0;text-align:center;color:var(--mute);font-size:14px}
+</style>
+<footer class="foot">
+<div class="in fgrid">
+<div><h4>Barber Ink Class</h4><p>Kursus barbershop dari Barber Ink Palangka Raya.</p><a class="s" href="index.html">← Kembali ke barbershop</a><a class="s" id="share" href="https://wa.me/?text=Lagi%20lihat%20kursus%20barbershop%20Barber%20Ink%20Class%20(Basic%20dan%20Advanced).%20Cek%20di%20sini%3A%20https%3A%2F%2Fbarberink.barberinkindonesia.workers.dev%2Fkelas">Bagikan ke teman lewat WhatsApp</a></div>
+<div><h4>Kontak</h4><a class="s" href="https://wa.me/6281348109350">WhatsApp <small>0813-4810-9350</small></a><a class="s" href="mailto:barberink.plk1@gmail.com">Email <small>barberink.plk1@gmail.com</small></a></div>
+<div><h4>Ikuti kami</h4><a class="s" href="https://www.instagram.com/barberinkpark/">Instagram <small>@barberinkpark</small></a><a class="s" href="https://www.tiktok.com/@barberinkpalangkaraya">TikTok <small>@barberinkpalangkaraya</small></a></div>
+<div><h4>Lokasi kelas</h4><p>Barber Ink Pusat, Jl. Sisingamangaraja No. 1, Menteng, Kec. Jekan Raya, Palangka Raya 73111</p></div>
+</div>
+<div class="word" aria-hidden="true"><span>BARBER INK CLASS</span></div>
+<p class="copy">© 2026 Barber Ink Palangka Raya, Kalimantan Tengah</p>
+</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const WA='6281348109350',MAIL='shintakd14@gmail.com',KEY='bik-daftar-v1';
+const PREVIEW=location.protocol==='file:'||/(^|\.)(claude\.ai|claudeusercontent\.com)$|^localhost$|^127\.|^\[?::1\]?$/.test(location.hostname);
+const CLS={basic:{n:'Basic (Pemula)',p:5e6,m:10},advanced:{n:'Advanced (Profesional)',p:4.5e6,m:6},bantu:{n:'Belum yakin, minta dibantu pilih'}};
+const rp=v=>'Rp'+Math.round(v).toLocaleString('id-ID');
+const rpj=v=>v>=1e6?'Rp'+(v/1e6).toLocaleString('id-ID',{maximumFractionDigits:1})+' juta':rp(v);
+const OK='<span class="y" role="img" aria-label="Ada"><svg class="ico" aria-hidden="true"><use href="#i-ok"/></svg></span>';
+const NO='<span class="n" role="img" aria-label="Tidak ada">–</span>';
+
+/* barber pole, same drawing as the main page */
+let st='';for(let y=0;y<=560;y+=56)st+=`<path fill="#d42a2f" d="M20 ${y+30}L100 ${y-30}V${y-16}L20 ${y+44}Z"/><path fill="#2346a8" d="M20 ${y+58}L100 ${y-2}V${y+12}L20 ${y+72}Z"/>`;
+const POLE=`<svg viewBox="0 0 120 520"><ellipse cx="60" cy="250" rx="62" ry="232" fill="url(#pglow)"/><circle cx="60" cy="44" r="30" fill="url(#pb)"/><rect x="18" y="72" width="84" height="24" rx="7" fill="url(#cm)"/><rect x="30" y="96" width="60" height="300" fill="#fbfbf8"/><g clip-path="url(#pc)"><g class="stripes">${st}</g></g><rect x="30" y="96" width="60" height="300" fill="url(#pg)"/><rect x="18" y="396" width="84" height="24" rx="7" fill="url(#cm)"/><path d="M32 420h56l-9 36H41z" fill="url(#cm)"/><circle cx="60" cy="470" r="12" fill="url(#cm)"/></svg>`;
+for(const el of $$('[data-pole]'))el.innerHTML=POLE;
+
+/* what each class contains, from the Barber Ink Class posters */
+const ROWS=[
+['Fondasi dari nol'],
+['Pengenalan alat','Fungsi dan cara pakai alat kerja barber, sebelum menyentuh kepala pelanggan.',1,0],
+['Jenis model haircut','Mengenal model-model potongan yang diminta pelanggan.',1,0],
+['Teknik dasar haircut','Teknik inti yang jadi pegangan di hampir setiap potongan.',1,0],
+['Naik level'],
+['Seleksi level standard','Tes awal untuk memastikan dasar potonganmu siap naik level.',0,1],
+['Pendalaman materi','Mempertajam teknik yang sudah kamu kuasai.',0,1],
+['Teknik pro haircut','Teknik tingkat lanjut untuk hasil yang lebih presisi.',0,1],
+['Ilmu bisnis barbershop','Bekal menjalankan barbershop sendiri, bukan cuma memotong.',0,1],
+['Bekal di depan pelanggan'],
+['Ilmu public speaking','Menjelaskan dan menyarankan potongan dengan meyakinkan, sesuai budaya konsultasi sampai tuntas di Barber Ink.',1,1],
+['Body gesture barberman','Postur dan gestur kerja yang terlihat profesional.',1,1],
+['Lulus dan sesudahnya'],
+['Ujian kelulusan','Lulus karena terbukti bisa, bukan sekadar hadir.',1,1],
+['Sertifikat','Sertifikat Barber Ink Academy, bukti kelulusan yang bisa kamu tunjukkan saat melamar kerja atau membuka usaha.',1,1],
+['Free akses seminar','Ikut seminar tanpa biaya tambahan.',1,1]];
+$('#cmpBody').innerHTML=ROWS.map(r=>r.length===1?`<tr class="grp"><th colspan="3" scope="colgroup">${r[0]}</th></tr>`:`<tr><th scope="row"><b>${r[0]}</b><span>${r[1]}</span></th><td data-c="b">${r[2]?OK:NO}</td><td data-c="a">${r[3]?OK:NO}</td></tr>`).join('');
+
+/* one place to choose a class: boards, quiz, calculator and form follow it */
+const pk=$('#paket');
+const setClass=(c,from)=>{
+  if(c==='basic'||c==='advanced'){
+    pk.dataset.sel=c;
+    $('#bd-basic').classList.toggle('on',c==='basic');$('#bd-advanced').classList.toggle('on',c==='advanced');
+    if(from!=='calc'){const r=document.querySelector(`input[name=c-kelas][value=${c}]`);if(r&&!r.checked){r.checked=true;calc()}}
+  }
+  if(from!=='form'&&from!=='calc'){const f=document.querySelector(`input[name=kelas][value=${c}]`);if(f){f.checked=true;compose()}}
+};
+document.addEventListener('click',e=>{const a=e.target.closest('[data-pick]');if(a&&a.dataset.pick)setClass(a.dataset.pick,'pick')});
+
+/* quiz */
+const EXP=['Belum pernah sama sekali','Pernah coba, belum rapi','Sudah bisa model dasar','Sudah kerja jadi barber'];
+const GOAL={kerja:'Kerja jadi barber',usaha:'Buka barbershop sendiri',sampingan:'Penghasilan sampingan',naik:'Naik level dan naik tarif'};
+const chip=(name,v,t)=>`<label class="chip"><input type="radio" name="${name}" value="${v}"><span>${t}</span></label>`;
+$('#qExp').innerHTML=EXP.map((t,i)=>chip('q-exp',i,t)).join('');
+$('#qGoal').innerHTML=Object.entries(GOAL).map(([v,t])=>chip('q-goal',v,t)).join('');
+const quiz={exp:null,goal:null};
+const WHY={
+ basic:{base:'Kamu butuh fondasi dulu: pengenalan alat, jenis model, dan teknik dasar haircut.',kerja:'Lulus ujian, kamu bisa ikut seleksi wawancara di Barber Ink, atau dibantu disalurkan ke barbershop lain.',usaha:'Setelah lulus Basic, lanjutkan ke Advanced untuk ilmu bisnis barbershop.',sampingan:'Setelah lulus, mulai terima pelanggan dari keluarga dan teman untuk menambah jam terbang.',naik:'Bangun fondasinya dulu, lalu naik level lewat kelas Advanced.'},
+ advanced:{base:'Dasarmu sudah ada. Advanced langsung ke pendalaman materi dan teknik pro, diawali Seleksi Level Standard.',kerja:'Lulus ujian, kamu bisa ikut seleksi wawancara di Barber Ink, atau dibantu disalurkan ke barbershop lain.',usaha:'Ilmu bisnis barbershop ada di kelas ini.',sampingan:'Teknik pro membantumu menerima lebih banyak jenis potongan.',naik:'Teknik pro haircut dan pendalaman materi untuk naik level.'}};
+const showQuiz=()=>{
+  const done=quiz.exp!==null&&quiz.goal!==null;
+  $('#recWait').hidden=done;$('#recWhy').hidden=!done;$('#recGo').hidden=!done;
+  if(!done){$('#recName').textContent='Basic atau Advanced?';$('#recWait').textContent=quiz.exp===null&&quiz.goal===null?'Pilih satu jawaban di setiap pertanyaan.':'Tinggal satu pertanyaan lagi.';return}
+  const c=+quiz.exp>=2?'advanced':'basic',w=WHY[c];
+  $('#recName').textContent='Kelas '+(c==='basic'?'Basic':'Advanced');
+  $('#recWhy').innerHTML=[w.base,w[quiz.goal]].map(t=>`<li><svg class="ico" aria-hidden="true"><use href="#i-ok"/></svg><span>${t}</span></li>`).join('');
+  const g=$('#recGo');g.dataset.pick=c;g.textContent='Daftar kelas '+(c==='basic'?'Basic':'Advanced');
+};
+const onQuiz=e=>{
+  const t=e.target;if(t.name==='q-exp')quiz.exp=t.value;else if(t.name==='q-goal')quiz.goal=t.value;else return;
+  if(quiz.exp!==null)$('#f-pengalaman').value=EXP[+quiz.exp];
+  if(quiz.goal!==null)$('#f-tujuan').value=GOAL[quiz.goal];
+  showQuiz();compose();
+};
+$('#kuis').addEventListener('change',onQuiz);
+
+/* break-even simulator */
+const C={tarif:$('#c-tarif'),pel:$('#c-pel'),hari:$('#c-hari'),bagi:$('#c-bagi')};
+const DEF={tarif:35000,pel:4,hari:5,bagi:60};
+const yearEl=$('#year');yearEl.innerHTML='<i></i>'.repeat(52);
+const cells=[...yearEl.children];
+const fill=i=>i.style.setProperty('--f',((i.value-i.min)/(i.max-i.min)*100)+'%');
+function calc(){
+  const k=document.querySelector('input[name=c-kelas]:checked').value,fee=CLS[k].p;
+  const t=+C.tarif.value,p=+C.pel.value,h=+C.hari.value,b=+C.bagi.value;
+  for(const i of Object.values(C))fill(i);
+  $('#o-tarif').textContent=rp(t);$('#o-pel').textContent=p+' orang';$('#o-hari').textContent=h+' hari';$('#o-bagi').textContent=b+'%';
+  const net=t*b/100,cuts=Math.ceil(fee/net),days=Math.ceil(cuts/p),weeks=Math.ceil(days/h),perDay=net*p,perWeek=perDay*h,perMonth=perWeek*52/12;
+  const yr=weeks>52;
+  $('#rWeeks').textContent=yr?'> 1 tahun':weeks+' minggu';
+  $('#rCuts').textContent=`${cuts.toLocaleString('id-ID')} potongan, sekitar ${days.toLocaleString('id-ID')} hari kerja.`;
+  $('#rDay').textContent=rp(perDay);$('#rMonth').textContent='≈ '+rpj(perMonth);
+  cells.forEach((c,i)=>c.classList.toggle('m',i<weeks));
+  $('#rAfter').textContent=yr?'Dengan angka ini, biaya kursus belum kembali dalam setahun. Coba naikkan jumlah pelanggan atau hari kerja.':weeks>=52?'Biaya kursus kembali tepat di akhir tahun pertama. Tahun-tahun berikutnya, skill-nya tetap milikmu.':`Sisa tahun pertama ≈ ${rpj((52-weeks)*perWeek)} untukmu. Tahun-tahun berikutnya, skill-nya tetap milikmu.`;
+  $('#slim').innerHTML=`Balik modal: <b>${yr?'lebih dari 1 tahun':weeks+' minggu'}</b>, bersih <span>≈ ${rpj(perMonth)}/bulan</span>`;
+}
+$('#modal').addEventListener('input',e=>{if(e.target.type==='range')calc()});
+$('#modal').addEventListener('change',e=>{if(e.target.name==='c-kelas'){setClass(e.target.value,'calc');calc()}});
+$('#cReset').addEventListener('click',()=>{for(const k in DEF)C[k].value=DEF[k];calc()});
+
+/* registration: the button is a plain WhatsApp link kept up to date */
+const F=$('#form'),go=$('#kirim'),bubble=$('#bubble');
+const FIELDS=['nama','wa','usia','kota','pengalaman','tujuan','mulai','catatan'];
+const val=id=>($('#f-'+id).value||'').trim();
+const kelas=()=>(F.querySelector('input[name=kelas]:checked')||{}).value||'';
+const kelasTxt=()=>{const k=kelas(),c=CLS[k];if(!c)return'';return c.p?`${c.n}, ${c.m}x pertemuan, ${rp(c.p)}`:c.n};
+const msg=()=>{
+  const L=['Halo Admin Barber Ink, saya mau daftar Barber Ink Class.','',
+  'Nama: '+(val('nama')||'-'),'No. WhatsApp: '+(val('wa')||'-'),'Usia: '+(val('usia')?val('usia')+' tahun':'-'),'Kota: '+(val('kota')||'-'),'Kelas: '+(kelasTxt()||'-')];
+  if(val('pengalaman'))L.push('Pengalaman: '+val('pengalaman'));
+  if(val('tujuan'))L.push('Tujuan: '+val('tujuan'));
+  if(val('mulai'))L.push('Rencana mulai: '+val('mulai'));
+  if(val('catatan'))L.push('Catatan: '+val('catatan'));
+  L.push('','Mohon info jadwal kelas dan langkah berikutnya. Terima kasih.');
+  return L.join('\n');
+};
+const save=()=>{try{const d={k:kelas()};for(const f of FIELDS)d[f]=val(f);localStorage.setItem(KEY,JSON.stringify(d))}catch(e){}};
+function compose(){const m=msg(),u='https://wa.me/'+WA+'?text='+encodeURIComponent(m);go.href=u;$('#again').href=u;bubble.textContent=m;save()}
+F.addEventListener('input',e=>{if(e.target.type==='radio'||e.target.type==='checkbox')return;compose();if(e.target.getAttribute('aria-invalid')==='true')check(false)});
+F.addEventListener('change',e=>{if(e.target.name==='kelas')setClass(e.target.value,'form');compose();check(false)});
+
+const ERR={nama:'Isi nama lengkapmu.',wa:'Nomor WhatsApp belum benar. Contoh: 0812 3456 7890.',usia:'Isi usia dengan angka.',kota:'Isi kota domisilimu.',kelas:'Pilih kelas, atau pilih Bantu pilihkan.',ok:'Centang persetujuan dulu ya.'};
+const phoneOk=v=>/^(?:0|62)8\d{7,12}$/.test(v.replace(/\D/g,''));
+function check(all){
+  const bad={nama:val('nama').length<2,wa:!phoneOk(val('wa')),usia:!(+val('usia')>=10&&+val('usia')<=99),kota:val('kota').length<2,kelas:!kelas(),ok:!$('#f-ok').checked};
+  let first=null;
+  for(const k in bad){
+    const el=k==='kelas'?F.querySelector('input[name=kelas]'):$('#f-'+k),shown=$('#e-'+k).textContent!=='';
+    const on=bad[k]&&(all||shown);
+    $('#e-'+k).textContent=on?ERR[k]:'';
+    if(k!=='kelas')el.setAttribute('aria-invalid',on?'true':'false');
+    if(on&&!first)first=el;
+  }
+  return first;
+}
+let sentKey='';
+const sendCopy=()=>{
+  if(PREVIEW||$('#f-hp').value)return;
+  const m=msg();if(m===sentKey)return;sentKey=m;
+  const body=new URLSearchParams({_subject:`Pendaftar Barber Ink Class: ${val('nama')} (${{basic:'Basic',advanced:'Advanced',bantu:'minta dibantu pilih'}[kelas()]||'-'})`,_template:'table',_captcha:'false',
+    'Nama':val('nama'),'WhatsApp':val('wa'),'Usia':val('usia'),'Kota':val('kota'),'Kelas':kelasTxt(),'Pengalaman':val('pengalaman')||'-','Tujuan':val('tujuan')||'-','Rencana mulai':val('mulai')||'-','Catatan':val('catatan')||'-',
+    'Waktu daftar':new Date().toLocaleString('id-ID',{timeZone:'Asia/Jakarta',dateStyle:'medium',timeStyle:'short'})+' WIB','Halaman':location.href});
+  try{fetch('https://formsubmit.co/ajax/'+MAIL,{method:'POST',headers:{Accept:'application/json'},keepalive:true,body}).catch(()=>{})}catch(e){}
+};
+go.addEventListener('click',e=>{
+  const bad=check(true);
+  if(bad){e.preventDefault();bad.focus();return}
+  compose();sendCopy();
+  $('#done').hidden=false;
+  $('#pv').textContent=PREVIEW?' Mode pratinjau: salinan ke email admin aktif setelah halaman ini online.':'';
+});
+F.addEventListener('submit',e=>{e.preventDefault();go.click()});
+
+/* restore a draft or a hot-reload snapshot */
+const restore=d=>{
+  if(!d)return;
+  for(const f of FIELDS)if(typeof d[f]==='string'&&d[f])$('#f-'+f).value=d[f];
+  if(d.k)setClass(d.k,'restore');
+};
+const start=data=>{
+  let d=data&&data.form;
+  if(!d){try{d=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){d=null}}
+  restore(d);
+  if(data&&data.calc)for(const k in DEF)if(data.calc[k])C[k].value=data.calc[k];
+  calc();compose();showQuiz();
+};
+try{window.claude?.hot?.snapshot?.(()=>{const form={k:kelas()};for(const f of FIELDS)form[f]=val(f);const c={};for(const k in DEF)c[k]=+C[k].value;return{form,calc:c}})}catch(e){}
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+
+/* gallery strip */
+const strip=$('#strip'),RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const slide=d=>strip.scrollBy({left:d*Math.max(260,strip.clientWidth*.7),behavior:RM?'auto':'smooth'});
+$('#prev').addEventListener('click',()=>slide(-1));$('#next').addEventListener('click',()=>slide(1));
+strip.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();slide(1)}else if(e.key==='ArrowLeft'){e.preventDefault();slide(-1)}});
+
+/* copy the class address */
+const cp=$('#cpAddr'),cpl=cp.querySelector('span'),addr=$('#a-kelas');let ct=0;
+const say=t=>{cpl.textContent=t;clearTimeout(ct);ct=setTimeout(()=>{cpl.textContent='Salin alamat'},2400)};
+const manual=()=>{const r=document.createRange();r.selectNodeContents(addr);const g=getSelection();g.removeAllRanges();g.addRange(r);say('Salin manual ya')};
+cp.addEventListener('click',()=>{try{navigator.clipboard.writeText(addr.textContent).then(()=>say('Alamat disalin'),manual)}catch(e){manual()}});
+
+/* solid nav after the first scroll */
+const nav=$('#nav');let tick=false;
+addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(()=>{tick=false;nav.classList.toggle('solid',scrollY>24)})}},{passive:true});
+nav.classList.toggle('solid',scrollY>24);
+}
+</script>
+</body>
+</html>
